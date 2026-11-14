@@ -11,6 +11,7 @@
 - [用 ChatGPT 和 Codex 做 3D 游戏：从一页企划到可玩的 Godot 原型](https://www.wesleychong.com/articles/chatgpt-codex-3d-game-godot-workflow)
 - [【Godot 教程】使用ChatGPT 和 Stable Diffusion 制作自己的独立游戏](https://www.bilibili.com/video/BV1No4y1c75d/)
 - [Wan2.1开源AI视频生成模型+ComfyUI本地部署与远程使用](https://zhuanlan.zhihu.com/p/1890817610419003556)
+- [Suno.AI Make any song you can imagine](https://sunnoai.com/)
 - [Coursera](https://www.coursera.org/courses?query=free)
 - [EurekaLabsAI](https://github.com/EurekaLabsAI)
 - [Primers • Ilya Sutskever's Top 30](https://aman.ai/primers/ai/top-30-papers/)
