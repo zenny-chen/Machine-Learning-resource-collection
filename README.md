@@ -541,6 +541,7 @@
 - [多模态大模型: 盘点\&Highlights part1——从BLIP到LLaVA](https://mp.weixin.qq.com/s?__biz=MjM5ODExNDA2MA==&mid=2449979937&idx=1&sn=bb7487099a9c063f77249b7a24b9885f)
 - [多模态大模型系列：Qwen-VL解读及其实战(以配图文案生成为例)](https://mp.weixin.qq.com/s?__biz=MjM5ODExNDA2MA==&mid=2449980609&idx=1&sn=b48971c44b368c24693f9297d8b961b8)
 - [Pika北大斯坦福联合推出RPG，多模态助力解决文生图两大难题](https://www.toutiao.com/article/7336460736702677538/)
+- [苹果新开源的Depth Pro 2火了：攻克单目深度锐利度与时序稳定性的双重矛盾](https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247667843&idx=1&sn=63fde94f20ffedc9c3d064984abf3f93)
 - [十分钟读懂旋转编码（RoPE）](https://www.toutiao.com/article/7291934189082296869/)
 - [大模型承重墙，去掉了就开始摆烂！苹果给出了「超级权重」](https://www.toutiao.com/article/7438893651855540745/)
 - [弥补LLM自回归推理缺陷！苹果联合提出LaDiR：潜在扩散增强文本推理](https://mp.weixin.qq.com/s?__biz=MjM5ODExNDA2MA==&mid=2449995257&idx=1&sn=df2bba1fc6b8307ecd1fe4f710b1d604&poc_token=HEWq9WijaX4WCctmK_6YB2jvMWxAz19eF9lTA4Vo)
